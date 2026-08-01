@@ -1,0 +1,623 @@
+html{
+    scroll-behavior: smooth;
+}
+ul{
+    list-style: none;
+
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+body{
+    font-family: sans-serif;
+}
+.main-color{
+    color: rgb(48.63% 22.75% 92.94%);
+}
+.bg-1{
+    background-color: rgb(249,250,251);
+}
+.bg-2{
+    background-color: rgb(48.63% 22.75% 92.94%);
+}
+.fs-12{
+    font-size: 12px;
+}
+.fs-20{
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.fs-48{
+    font-size: 3rem;
+    font-weight: 900;
+}
+.cursor-p{
+    cursor:pointer;
+}
+/*.......... navbar............... */
+nav .navbar-collapse .nav-link.active{
+    color: rgb(48.63% 22.75% 92.94%);
+    font-weight: 600;
+    position: relative;
+
+}
+nav .navbar-collapse .nav-link.active::after{
+    content: "";
+    width: 44px;
+    height: 2px;
+    background-color: rgb(48.63% 22.75% 92.94%);
+    position: absolute;
+    bottom: 3px;
+    left:8px;
+
+}
+.nav-link:hover{
+    color: rgb(48.63% 22.75% 92.94%);
+}
+.nav-item .nav-link{
+    position: relative;
+}
+.nav-item.before .nav-link::before{
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: rgb(48.63% 22.75% 92.94%);
+    position: absolute;
+    bottom: 3px;
+    left:8px;
+    transition: 0.3s ease;
+}
+.nav-item.before .nav-link:hover::before{
+    width: 80%;
+}
+.navbar-toggler{
+    border: 0;
+    color: black;
+    transition: 0.3s ease;
+
+}
+.navbar-toggler:hover{
+    color: rgb(48.63% 22.75% 92.94%);
+}
+/* .nav-link:hover:: */
+/* }
+.nav-link:hover{
+    color: #cbfe1c;
+}
+.navbar-nav .nav-link.active{
+    color:#cbfe1c;
+}
+.navbar-toggler{
+    border: 0;
+    color: white;
+    transition: 0.3s ease;
+
+}
+.navbar-toggler:hover{
+    color: #cbfe1c;
+}
+.navbar-toggler:focus{
+    border: 0;
+    box-shadow: none;
+}
+nav .btn-primary{
+    background-color: #cbfe1c;
+    color: black;
+    padding:8px 25px;
+    transition: 0.5s ease;
+    position: relative;
+    overflow: hidden;
+}
+nav .btn-primary::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right:-100% ;
+    background:linear-gradient(120deg,transparent,rgba(255, 255, 255, 0.4) ,transparent,rgba(255, 255, 255, 0.4) ,transparent);
+    width: 100%;
+    height: 100%;
+    transition: 0.1s ease;
+    border-radius: 8px;
+
+}
+nav .btn-primary:hover{
+    background-color: #acdd1a;
+    color: black;
+    background-image:linear-gradient(120deg,transparent,rgba(255, 255, 255, 0.4) ,transparent,rgba(255, 255, 255, 0.4) ,transparent);
+}
+nav .btn-primary:hover:after{
+    right: 0;
+
+
+}
+.navbar>.container{
+    padding: 0;
+} */
+
+
+/* ........header section......... */
+.fs-14{
+    font-size: 14px;
+}
+.fs-60{
+    font-size: 60px;
+}
+header{
+    background-image:linear-gradient(to top, rgba(150,18,251,0.7),rgba(150,18,251,0.9) ),url(../images/image1.jpeg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0;
+    background-attachment: fixed;
+}
+header .fa-location-dot{
+    position: absolute;
+    top: 56%;
+    left: 8%;
+}
+form .form-control,form .form-select{
+    
+    transition: 0.3s ease;
+}
+form .form-control:focus,form .form-select:focus{
+    
+    border: 1px solid rgb(156, 32, 250);
+    box-shadow: none;
+}
+
+.form-select{
+    background-image: none;
+}
+header button.btn{
+    font-size: 1.125rem;
+    font-weight: 600;
+    background-color: rgb(150,18,251);
+}
+header button.btn:hover{
+    background-color: rgb(108, 7, 185);
+}
+.fs-30{
+    font-size: 1.875rem;
+}
+.color{
+    color: #ddd6ff;
+}
+/* ........................ */
+.main-titel>span.after{
+    background-color: rgb(246,244,255);
+}
+.main-titel>span.after::after{
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-image: linear-gradient(to right, rgb(108, 7, 185) , rgba(255,255,255,0.9));
+    position: absolute;
+    top: 13px;
+    right: -75px;
+}
+.main-titel>span.after::before{
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-image: linear-gradient(to left, rgb(108, 7, 185) , rgba(255,255,255,0.9));
+    position: absolute;
+    top: 13px;
+    left: -75px;
+}
+.main-titel h2 span{
+    background: linear-gradient(to right, rgb(108, 7, 185) , rgb(246,150,12));
+    background-clip: text;
+    color: transparent;
+}
+.main-titel p{
+    color: #4a5565;
+}
+.card .card-img-top{
+    transition: 0.3s ease;
+    height: 250px;
+    overflow: hidden;
+}
+.card:hover .card-img-top{
+    transform: scale(1.1); 
+}
+.card .cover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 300px;
+}
+.card .fa-heart{
+    padding:12px 15px;
+    color: rgb(74,85,101);
+}
+.card .fa-heart:hover{
+    color: red;
+}
+.bg-3{
+    background-color: rgb(0,166,62);
+}
+.bg-4{
+    background-color: rgb(225,113,0);
+}
+.fs-30{
+    font-size: 1.875rem;
+}
+.card-body figure img{
+    width: 32px;
+    height: 32px;
+}
+.card-body>p,.card-body figure span{
+    color: #4a5565;
+}
+.card-body button{
+    background-color: rgb(237,233,254);
+    width: fit-content;
+}
+.card-body button:hover{
+    background-color: rgb(235, 232, 235);
+    color:rgb(108, 7, 185);
+}
+.premium-collection .container-md>button:hover{
+    background-color: rgb(91, 12, 228);
+}
+
+
+/* .....services section */
+.services .item1 i{
+    padding: 18px 20px;
+    margin-right: 20px;
+}
+.services p{
+    color: #4a5565;
+}
+.services ul.nav-pills{
+    border-bottom: 1px rgb(229,231,235) solid;
+}
+.services .nav-pills .nav-link.active{
+    background-color: rgb(245,243,255);
+    color: rgb(127,34,254);
+    border-bottom: 3px solid rgb(127,34,254);
+}
+.services .nav-pills .nav-link{
+    border-radius: 0;
+    padding: 15px 20px;
+    color: #4a5565;
+    transition: color 0.3s ease;
+}
+.services .nav-pills .nav-link:hover{
+    color: rgb(127,34,254);
+    border-bottom: 2px solid rgb(189, 172, 214);
+}
+.services .row button{
+    transition: 0.3s ease;
+}
+.services .row button:hover{
+    
+    background-color: rgb(91, 12, 228);
+}
+.fs-18{
+    font-size: 1.125rem;
+}
+.services .text1{
+    padding: 15px 28px;
+    position: absolute;
+    left: 10px;
+    top: 68%;
+}
+.services .text2{
+    padding: 15px 28px;
+    position: absolute;
+    right: -35px;
+    top: 68%;
+}
+.services .row button.bg-5{
+    background-color:  rgb(0,166,62);
+}
+.services .row button.bg-5:hover{
+    background-color:  rgb(4, 116, 45);
+}
+.services .item2 i{
+    padding: 18px 20px;
+    margin-right: 20px;
+    color: rgb(0,166,62);
+    background-color: #dbfce7;
+}
+.services .item3 i{
+    padding: 18px 20px;
+    margin-right: 20px;
+    color: rgb(208,135,0);
+    background-color: rgb(254,249,194);
+}
+.services .row button.bg-6{
+    background-color:  rgb(208,135,0);
+}
+.services .row button.bg-6:hover{
+    background-color:  rgb(180, 121, 10);
+}
+.services .item4 i{
+    padding: 18px 20px;
+    margin-right: 20px;
+    color: rgb(79,57,246);
+    background-color: rgb(224,231,255);
+}
+.services .row button.bg-7{
+    background-color:  rgb(79,57,246);
+}
+.services .row button.bg-7:hover{
+    background-color:  rgb(60, 41, 201);
+}
+/* .........testimonials sectio........ */
+
+.main-titel>span.before{
+    background-color: rgb(246,244,255);
+}
+.main-titel>span.before::after{
+    content: "";
+    width: 70px;
+    height: 3px;
+    background-image: linear-gradient(to left,rgb(124,58,237),rgb(216,95,240) , rgb(253,153,0));
+    position: absolute;
+    top: 13px;
+    right: -85px;
+}
+.main-titel>span.before::before{
+    content: "";
+    width: 70px;
+    height: 3px;
+    background-image: linear-gradient(to right,rgb(124,58,237),rgb(216,95,240) , rgb(253,153,0)) ;
+    position: absolute;
+    top: 13px;
+    left: -85px;
+}
+.fa-star{
+    color: #ffb900;
+}
+.testimonials figure img{
+    width: 64px;
+    height: 64px ;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+.testimonials .item p{
+    color: #364153;
+}
+.testimonials figure p{
+    color:#4a5565;
+}
+.testimonials .carousel-control-prev{
+    top: 160px;
+    color: white;
+    background-color: rgba(255,255,255,0.8);
+    width: 50px;
+    border-radius: 50%;
+    height: 50px;
+}
+.testimonials .carousel-control-prev i.fa-angle-left{
+    color: white;
+}
+.testimonials .carousel-control-next{
+    top: 160px;
+    
+    color: white;
+    background-color: rgba(255,255,255,0.8);
+    width: 50px;
+    border-radius: 50%;
+    height: 50px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+.testimonials .carousel-item{
+    width: 90%;
+    margin-left: 50px;
+}
+/* .testimonials .carousel-inner{
+    display: flex;
+    width: 400%;
+    animation: mero 12s  infinite;
+}
+.testimonials .carousel-item{
+    width: 100%;
+    display: block;
+}
+@keyframes mero{
+    0%{
+        transform: translateX(0);
+    }
+    20%{
+        transform: translateX(0);
+    }
+    25%{
+        transform: translateX(100%);
+    }
+    45%{
+        transform: translateX(100%);
+    }
+    50%{
+        transform: translateX(200%);
+    }
+    70%{
+        transform: translateX(200%);
+    }
+    75%{
+        transform: translateX(200%);
+    }
+    95%{
+        transform: translateX(300%);
+    }
+    100%{
+        transform: translateX(0);
+    }
+} */
+/* .......................... */
+.accordion-button{
+    background-color: white;
+}
+.accordion-button:focus{
+    box-shadow: none;
+    border: 0;
+    background-color: white;
+    color: black;
+
+}
+.accordion-item{
+    width: 80%;
+    
+}
+
+.accordion-collapse p{
+    color: #4a5565;
+}
+/* .........contact section */
+.contact .main-titel>span.after{
+    background-color: white;
+}
+.contact .main-titel h3 span{
+    background: linear-gradient(to right, rgb(108, 7, 185) , rgb(246,150,12));
+    background-clip: text;
+    color: transparent;
+}
+.text-color{
+    color: #4a5565;
+}
+.contact .contant1 i{
+    padding: 32px ;
+    transition: 0.3s ease;
+    display: flex;
+    justify-content: center;
+}
+.contact .contant1 .item1,.contact .contant1 .item2,.contact .contant1 .item3,.contact .contant1 .item4{
+    border: 2px rgb(243,244,246) solid;
+    transition: 0.3s ease;
+}
+.contact .contant1 .item1:hover{
+    transform: translate(1%,-3%);
+    border: 2px rgb(190, 153, 218) solid;
+}
+.contact .contant1 .item2:hover{
+    transform: translate(1%,-3%);
+    border: 2px rgb(192, 138, 233) solid;
+}
+.contact .contant1 .item1:hover i,.contact .contant1 .item2:hover i,.contact .contant1 .item3:hover i,.contact .contant1 .item4:hover i{
+    padding: 35px;
+}
+.contact .contant1 .item2 i{
+    background-color: rgb(160,42,255);
+}
+.contact .contant1 .item3 i{
+    background-image: linear-gradient(-45deg,rgb(250,149,35) ,rgb(228,73,232)) ;
+}
+.contact .contant1 .item4 i{
+    background-color: rgb(88,78,252);
+}
+.color-5{
+    color: #e60076;
+}
+.color-6{
+    color:rgb(88,78,252) ;
+}
+.contact .contant1 .item3:hover{
+    transform: translate(1%,-3%);
+    border: 2px rgb(244, 164, 247) solid;
+}
+.contact .contant1 .item4:hover{
+    transform: translate(1%,-3%);
+    border: 2px rgb(156, 151, 255)solid;
+}
+.contact .contant2 .item1 i{
+    color: rgb(127,34,254);
+    background-color: white;
+    padding: 18px 26px;
+    font-size: 18px;
+}
+.contact .contant2 .item2 i{
+    color: rgb(152,16,250);
+    background-color: white;
+    padding: 18px 26px;
+    font-size: 18px;
+}
+.contact .contant2 .item3 i{
+    color: rgb(230,0,118);
+    background-color: white;
+    padding: 18px 26px;
+    font-size: 18px;
+}
+.contact .contant2 .item4 i{
+    color: rgb(79,57,246);
+    background-color: white;
+    padding: 18px 26px;
+    font-size: 18px;
+}
+.contact .contant2 .text i{
+    margin: 5px;
+    padding: 20px;
+    background-color: rgba(236, 227, 232, 0.6);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    transition: 0.3s;
+}
+.contact .contant2 .text i:hover{
+    transform:scale(1.2,1.2);
+}
+.contact .contant2 form button:hover{
+    background-color:rgb(88, 22, 134) ;
+}
+footer .text i{
+    margin: 5px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    transition: 0.3s;
+}
+footer .text i:hover{
+    background-color: rgb(88, 22, 134);
+}
+footer .item{
+    border-bottom: 1px rgb(101,47,157) solid;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .......... */
+.footer .hover{
+    transition: 0.4s ease;
+}
+.footer .hover:hover{
+    color: #cbfe1c;
+}
+.footer .end{
+    border-top:1px solid rgb(54,65,83) ;
+}

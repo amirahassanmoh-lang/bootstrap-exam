@@ -1,0 +1,10 @@
+@media(min-width:100px){
+    nav .btn-primary{
+        width: 100%;
+    }
+}
+@media(min-width:1000px){
+    nav .btn-primary{
+        width: fit-content;
+    }
+}
